@@ -1,7 +1,8 @@
 # Vitrina Argentina
 
-Informe de situación de la Argentina, por Benjamín Tripier (NTN Consultores Gerenciales).
+Datos que la página [ntn-consultores.com](https://ntn-consultores.com) lee automáticamente. Por Benjamín Tripier (NTN Consultores Gerenciales).
 
-El archivo `vitrina.json` contiene la última edición. La página [ntn-consultores.com](https://ntn-consultores.com) lo lee automáticamente.
-
-Se actualiza los martes y viernes.
+- `vitrina.json`: Vitrina Argentina, informe de situación de la Argentina (martes y viernes).
+- `radar.json`: Radar Venezuela, informe de situación de Venezuela (miércoles y viernes).
+- `webinar.json`: el bloque del próximo webinar (`"visible": false` lo oculta).
+- `og-ntn.jpg`: imagen que se ve al compartir la página en redes.
