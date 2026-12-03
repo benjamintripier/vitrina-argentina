@@ -2,19 +2,53 @@
   "edicion": "Miércoles 25 de noviembre de 2026",
   "datos_al": "Datos al cierre del martes 24",
   "lecturas": [
-    {"titulo": "Lo que se mueve", "texto": "El Gobierno presentó el Plan Venezuela Renace: promete crecer 6,3% por año durante una década, llevar el petróleo a 2,91 millones de barriles diarios en 2036 y reestructurar toda la deuda pública."},
-    {"titulo": "Lo que preocupa", "texto": "Por primera vez en años el Estado reconoce su deuda: US$ 237.544 millones, 242% del PIB. Y el dólar oficial ya pasó los Bs. 920, con más de 200% de suba en el año."},
-    {"titulo": "Lo que mejora", "texto": "La inflación de octubre fue 6,2%, la más baja de 2026, y el petróleo sigue creciendo de a poco, con el Merey por encima de US$ 90."},
-    {"titulo": "El techo: la electricidad", "texto": "Cada barril consume unos 70 kWh. Con la red actual, todo lo que se produce por encima de 800.000 barriles diarios se paga con luz que deja de llegar a hogares, comercios e industrias."},
-    {"titulo": "Nuestra lectura", "texto": "Hay rumbo, pero todavía no hay reglas. Lo que va a mover la aguja en diciembre es la política: el nuevo TSJ, el CNE y el diálogo."}
+    {
+      "titulo": "Lo que se mueve",
+      "texto": "El Gobierno presentó el Plan Venezuela Renace: promete crecer 6,3% por año durante una década, llevar el petróleo a 2,91 millones de barriles diarios en 2036 y reestructurar toda la deuda pública."
+    },
+    {
+      "titulo": "Lo que preocupa",
+      "texto": "Por primera vez en años el Estado reconoce su deuda: US$ 237.544 millones, 242% del PIB. Y el dólar oficial ya pasó los Bs. 920, con más de 200% de suba en el año."
+    },
+    {
+      "titulo": "Lo que mejora",
+      "texto": "La inflación de octubre fue 6,2%, la más baja de 2026, y el petróleo sigue creciendo de a poco, con el Merey por encima de US$ 90."
+    },
+    {
+      "titulo": "El techo: la electricidad",
+      "texto": "Cada barril consume unos 70 kWh. Con la red actual, todo lo que se produce por encima de 800.000 barriles diarios se paga con luz que deja de llegar a hogares, comercios e industrias."
+    },
+    {
+      "titulo": "Nuestra lectura",
+      "texto": "Hay rumbo, pero todavía no hay reglas. Lo que va a mover la aguja en diciembre es la política: el nuevo TSJ, el CNE y el diálogo."
+    }
   ],
   "tablero": [
-    {"indicador": "Petróleo (OPEP, octubre)", "valor": "1,158 M b/d"},
-    {"indicador": "Merey (octubre)", "valor": "US$ 91,66"},
-    {"indicador": "Dólar oficial BCV", "valor": "Bs. 922,56"},
-    {"indicador": "Inflación (octubre)", "valor": "6,2%"},
-    {"indicador": "Inflación interanual", "valor": "376,9%"},
-    {"indicador": "Deuda pública reconocida", "valor": "US$ 237.544 M"}
+    {
+      "indicador": "Petróleo (OPEP, octubre)",
+      "valor": "1,158 M b/d"
+    },
+    {
+      "indicador": "Merey (octubre)",
+      "valor": "US$ 91,66"
+    },
+    {
+      "indicador": "Dólar oficial BCV",
+      "valor": "Bs. 922,56"
+    },
+    {
+      "indicador": "Inflación (octubre)",
+      "valor": "6,2%"
+    },
+    {
+      "indicador": "Inflación interanual",
+      "valor": "376,9%"
+    },
+    {
+      "indicador": "Deuda pública reconocida",
+      "valor": "US$ 237.544 M"
+    }
   ],
-  "nota": "Cierre del martes 24 de noviembre. Fuentes: BCV, OPEP (fuentes secundarias) y cifras oficiales del Plan Venezuela Renace."
+  "nota": "Cierre del martes 24 de noviembre. Fuentes: BCV, OPEP (fuentes secundarias) y cifras oficiales del Plan Venezuela Renace.",
+  "etiqueta": "Informe de situación · martes y viernes"
 }
