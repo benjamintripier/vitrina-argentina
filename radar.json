@@ -2,20 +2,86 @@
   "edicion": "Jueves 3 de diciembre de 2026",
   "datos_al": "Datos al 3 de diciembre",
   "etiqueta": "Informe de situación · martes y viernes",
+  "lectura_min": 6,
+  "resumen": "Buen día. Esto es Radar Venezuela, el informe de situación de Venezuela: lo que se mueve en la economía y qué significa para su empresa. La gran noticia de la semana es política: arrancó la renovación del Tribunal Supremo, el primer paso de la hoja de ruta hacia elecciones en 2027. Es un paso, no la llegada: falta el CNE, falta una fecha y faltan reglas. Lo que preocupa: el petróleo perdió cerca de 20% en noviembre. El Brent cerró el mes en torno a 90 dólares y el WTI en 82. Para Venezuela eso no es un dato lejano: los dólares de la venta de crudo son los que sostienen al bolívar. Lo que mejora: el dólar oficial subió solo 4,4% en noviembre, la brecha con el paralelo ronda el 15% y el riesgo país bajó a menos de la mitad que en enero. Mi lectura: la transición sigue congelada, pero la economía se mueve. El techo no lo pone el mercado sino la electricidad. Nos vemos el martes.",
   "lecturas": [
-    {"titulo": "Lo que se mueve", "texto": "Arrancó la renovación del TSJ, el primer paso de la hoja de ruta hacia elecciones en 2027. Pero juristas como Martha Tineo advierten que un TSJ nuevo no garantiza por sí solo una transición democrática: falta el CNE, la libertad de los presos políticos y una fecha electoral."},
-    {"titulo": "Lo que preocupa", "texto": "El dólar oficial no se detiene: cerró noviembre en Bs. 928,54 y ya supera los Bs. 934. Acumula 211% desde diciembre de 2025. La deuda reconocida sigue en US$ 237.544 millones, 242% del PIB."},
-    {"titulo": "Lo que mejora", "texto": "En noviembre el dólar oficial subió 4,4%, el tercer aumento mensual más bajo del año. Y la OPEP+ mantuvo sus recortes sin cambios: Venezuela sigue exenta de cuotas y el Brent ronda los US$ 95."},
-    {"titulo": "El techo: la electricidad", "texto": "La regla no cambia: cada barril consume unos 70 kWh. Con la red actual, cada barril por encima de 800.000 diarios se paga con luz que deja de llegar a hogares e industrias."},
-    {"titulo": "Nuestra lectura", "texto": "Transición congelada: hay movimiento institucional, pero todavía no hay reglas. Lo que hay que mirar en diciembre es el CNE y la fecha electoral, y en la economía, si la electricidad acompaña al petróleo."}
+    {"titulo": "Lo que se mueve", "texto": "Arrancó la renovación del TSJ, primer paso de la hoja de ruta hacia elecciones en 2027. Pero un TSJ nuevo no garantiza por sí solo la transición: falta el CNE, la libertad de los presos políticos y una fecha electoral."},
+    {"titulo": "Lo que preocupa", "texto": "El petróleo perdió cerca de 20% en noviembre (Brent US$ 90, WTI US$ 82). Los dólares de la venta de crudo son los que sostienen al bolívar: si el precio no se recupera, la presión sobre el dólar vuelve en enero."},
+    {"titulo": "Lo que mejora", "texto": "El dólar oficial subió 4,4% en noviembre, el tercer aumento más bajo del año. La brecha con el paralelo ronda 15%, contra 50% en enero, y el riesgo país bajó de 12.671 a 4.473 puntos en 2026."},
+    {"titulo": "El techo: la electricidad", "texto": "La demanda eléctrica superó los 17.000 MW y los cortes siguen entre 6 y 10 horas diarias en buena parte del país. Cada barril consume unos 70 kWh: sin megavatios nuevos, más petróleo es menos luz para hogares e industrias."},
+    {"titulo": "Nuestra lectura", "texto": "Transición congelada: hay movimiento institucional, pero todavía no hay reglas. En diciembre hay que mirar el CNE y la fecha electoral; en la economía, el precio del crudo y los megavatios."}
+  ],
+  "secciones": [
+    {"titulo": "1. Para el inversor", "items": [
+      {"subtitulo": "Riesgo país", "texto": "El EMBI de JP Morgan ubicaba a Venezuela en 4.473 puntos a comienzos de noviembre. Arrancó 2026 en 12.671. Es una caída de casi dos tercios, aunque desde el mínimo de mayo (3.843) volvió a subir unos 630 puntos. Sigue entre los más altos de la región."},
+      {"subtitulo": "Deuda", "texto": "El Estado reconoce US$ 237.544 millones, 242% del PIB, en incumplimiento prolongado. Nuestro orden esperado no cambia: primero el FMI, después la auditoría y recién entonces el canje. Ni la forma ni el porcentaje que se reconocerá están definidos."},
+      {"subtitulo": "Reservas", "texto": "Las reservas internacionales cerraron la semana del 27 de noviembre en US$ 12.361 millones: 7,1% menos que al cierre de 2025. El BCV está usando dólares para sostener la moneda."}
+    ], "lectura": "El mercado ya descuenta la transición, pero no la seguridad jurídica. Ese es el próximo salto y depende de la política, no de la economía."},
+    {"titulo": "2. Petróleo: el motor y su techo", "items": [
+      {"subtitulo": "Producción", "texto": "En octubre, las fuentes secundarias de la OPEP midieron 1,158 millones de barriles diarios; el Gobierno informó 1,22 millones, el noveno mes seguido de subida. Las exportaciones crecieron 33% y superan 1,07 millones de barriles diarios. Los datos de noviembre salen a mediados de diciembre."},
+      {"subtitulo": "Precio", "texto": "Noviembre fue un mes malo: el Brent cerró en torno a US$ 90 y el WTI a US$ 82, con pérdidas cercanas a 20% en el mes. La OPEP+ mantuvo sus recortes hasta junio de 2027; Venezuela sigue exenta de cuotas."},
+      {"subtitulo": "La electricidad", "texto": "La demanda superó los 17.000 MW, un nivel que no se veía en una década. Los cortes van de 6 a más de 10 horas diarias, con zonas de Táchira y Maracay que pasan uno o dos días sin luz. Con 70 kWh por barril, producir 1,16 millones de barriles exige unos 3.400 MW solo para el petróleo."}
+    ], "lectura": "Menos precio y el mismo techo eléctrico: 2027 no se gana sumando barriles, sino sumando megavatios."},
+    {"titulo": "3. Dólar y dinero", "items": [
+      {"subtitulo": "Oficial", "texto": "El BCV fijó Bs. 934,30 para el 3 de diciembre. En noviembre subió 4,4% y en el año acumula 211%."},
+      {"subtitulo": "Paralelo", "texto": "La brecha con el paralelo bajó de cerca de 50% en enero a alrededor de 15% en noviembre (mínimo de 13,4% según Summa). Detrás está la Cuenta Custodia: de US$ 12.263 millones recibidos por la venta tutelada de petróleo hasta septiembre, el BCV ya pidió 98,7% para el mercado cambiario."},
+      {"subtitulo": "Liquidez (M2)", "texto": "El BCV no publica con regularidad la liquidez. El último dato disponible, de mayo, era de Bs. 1,95 billones, 117% más que en diciembre de 2025. Con un M2 que crece más rápido que los dólares disponibles, el ancla del bolívar depende del petróleo."}
+    ], "lectura": "El bolívar está atado al barril. Si el crudo sigue en 80-90 dólares, habrá menos divisas para el mercado en el primer trimestre."},
+    {"titulo": "4. Para la clase media", "items": [
+      {"subtitulo": "Precios", "texto": "La inflación de octubre fue 6,2%, la más baja del año. Pero la interanual sigue en 376,9% y la acumulada a octubre en 245%. La de noviembre se conoce en los primeros días de diciembre."},
+      {"subtitulo": "Ingresos y servicios", "texto": "El salario mínimo sigue en Bs. 130 desde 2022 y el ingreso se paga en bonos. Los cortes de luz alteran la rutina de hogares y comercios: en septiembre hubo 531 protestas por fallas eléctricas."}
+    ]},
+    {"titulo": "5. Política y transición", "items": [
+      {"subtitulo": "TSJ", "texto": "La renovación del Tribunal Supremo abre la hoja de ruta: TSJ, CNE, vacancia y elecciones. Para juristas como Martha Tineo, no garantiza por sí sola una transición democrática."},
+      {"subtitulo": "Estados Unidos", "texto": "Sigue controlando el petróleo y la cuenta donde se depositan sus ingresos. La relación con el FMI se restableció en abril, todavía sin programa."}
+    ], "lectura": "La esperanza está en una elección presidencial con reglas claras. Hasta entonces, la seguridad jurídica no cambia."}
   ],
   "tablero": [
-    {"indicador": "Dólar oficial BCV (3/12)", "valor": "Bs. 934,30"},
-    {"indicador": "Suba del dólar en noviembre", "valor": "4,4%"},
-    {"indicador": "Suba del dólar en 2026", "valor": "211%"},
-    {"indicador": "Petróleo (OPEP, octubre)", "valor": "1,158 M b/d"},
-    {"indicador": "Inflación (octubre)", "valor": "6,2%"},
-    {"indicador": "Deuda pública reconocida", "valor": "US$ 237.544 M"}
+    {"indicador": "Dólar oficial BCV (3/12)", "valor": "Bs. 934,30", "comentario": "+4,4% en noviembre; +211% en 2026"},
+    {"indicador": "Brecha con el paralelo (nov)", "valor": "≈ 15%", "comentario": "Era ≈ 50% en enero"},
+    {"indicador": "Liquidez M2 (mayo)", "valor": "Bs. 1,95 billones", "comentario": "Último dato publicado; +117% vs dic-2025"},
+    {"indicador": "Reservas internacionales (27/11)", "valor": "US$ 12.361 M", "comentario": "−7,1% en el año"},
+    {"indicador": "Riesgo país EMBI (2/11)", "valor": "4.473 pb", "comentario": "12.671 pb en enero"},
+    {"indicador": "Brent (30/11)", "valor": "US$ 90,44", "comentario": "≈ −20% en noviembre"},
+    {"indicador": "WTI (30/11)", "valor": "US$ 82,40", "comentario": "≈ −20% en noviembre"},
+    {"indicador": "Merey (octubre)", "valor": "US$ 91,66", "comentario": "Noviembre, aún sin publicar"},
+    {"indicador": "Producción OPEP (octubre)", "valor": "1,158 M b/d", "comentario": "Gobierno: 1,22 M b/d"},
+    {"indicador": "Oro (1/12)", "valor": "US$ 3.656,89 /oz", "comentario": "−6% en noviembre"},
+    {"indicador": "Inflación (octubre)", "valor": "6,2%", "comentario": "Interanual 376,9%"},
+    {"indicador": "Deuda pública reconocida", "valor": "US$ 237.544 M", "comentario": "242% del PIB"}
   ],
-  "nota": "Tasa BCV al 3 de diciembre (Finanzas Digital, BCV). OPEP+ y Brent: EFE, 29 de noviembre. Producción de noviembre e inflación de noviembre todavía no publicadas."
+  "semaforo": [
+    {"area": "Petróleo", "estado": "Atención", "desafio": "Precio −20% en noviembre.", "oportunidad": "Producción y exportaciones en alza."},
+    {"area": "Electricidad", "estado": "Alerta", "desafio": "Cortes de 6 a 10 horas y demanda récord.", "oportunidad": "Inversión en generación como negocio prioritario."},
+    {"area": "Cambio", "estado": "Atención", "desafio": "Depende de los dólares del crudo.", "oportunidad": "Brecha en mínimos del año."},
+    {"area": "Deuda", "estado": "Atención", "desafio": "242% del PIB, sin programa del FMI.", "oportunidad": "Riesgo país muy por debajo de enero."},
+    {"area": "Política", "estado": "Alerta", "desafio": "Sin CNE ni fecha electoral.", "oportunidad": "La renovación del TSJ abre la hoja de ruta."}
+  ],
+  "que_hacer": [
+    "Planifique el primer trimestre con un dólar más presionado si el crudo no se recupera.",
+    "Asegure su energía: planta propia, turnos y contratos que contemplen cortes.",
+    "Explore con capital chico y rápido: franquicias, servicios y nichos, sin comprometer activos grandes.",
+    "Siga mes a mes la producción de la OPEP y, sobre todo, los megavatios nuevos que entran al sistema."
+  ],
+  "agenda": [
+    "Primeros días de diciembre: inflación de noviembre (BCV).",
+    "Mediados de diciembre: informe mensual de la OPEP con la producción de noviembre.",
+    "Diciembre: avance de la renovación del TSJ y posible designación del CNE.",
+    "Martes 15 de diciembre, 20 h Buenos Aires / 19 h Caracas: segundo webinar \"Análisis del entorno venezolano y perspectivas para el año 2027\"."
+  ],
+  "fuentes": [
+    {"texto": "Tasa BCV y dólar en noviembre: Finanzas Digital, 30 de noviembre", "url": "https://finanzasdigital.com/dolar-bcv-sube-noviembre-tercer-menor-aumento-2026/"},
+    {"texto": "Reservas internacionales: Finanzas Digital, 30 de noviembre", "url": "https://finanzasdigital.com/reservas-internacionales-bcv-27-11-2026/"},
+    {"texto": "Riesgo país: La Patilla, 4 de noviembre", "url": "https://lapatilla.com/2026/11/04/riesgo-pais-de-venezuela-alcanza-los-4-473-puntos-y-se-mantiene-entre-los-mas-altos-de-latinoamerica/"},
+    {"texto": "Riesgo país en 2026: Bloomberg Línea, 16 de septiembre", "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/venezuela-reduce-a-la-mitad-su-riesgo-pais-en-2026-que-hay-detras-de-la-caida/"},
+    {"texto": "Petróleo en noviembre: Times Brasil/CNBC, 30 de noviembre", "url": "https://timesbrasil.com.br/mundo/petroleo/petroleo-recua-e-acumula-perdas-de-quase-20-em-novembro/"},
+    {"texto": "OPEP+: El Diario/EFE, 29 de noviembre", "url": "https://eldiario.com/2026/11/29/opep-oferta-petrolera-primeros-meses-2027/"},
+    {"texto": "Crisis eléctrica: El Diario, 28 de noviembre", "url": "https://eldiario.com/2026/11/28/crisis-electrica-venezuela-3/"},
+    {"texto": "Cuenta Custodia y brecha: La Patilla/El País, 17 de noviembre", "url": "https://lapatilla.com/2026/11/17/venezuela-destina-a-sostener-su-moneda-los-12-000-millones-de-la-venta-tutelada-de-petroleo/"},
+    {"texto": "Producción, exportaciones y brecha (Summa): La República, 30 de noviembre", "url": "https://www.larepublica.co/globoeconomia/recuperacion-venezolana-se-ve-en-dolares-exportaciones-y-el-comercio-4536439"},
+    {"texto": "Oro: La República, 1 de diciembre", "url": "https://www.larepublica.co/finanzas/precio-del-oro-hoy-1-de-diciembre-4537692"},
+    {"texto": "Liquidez monetaria (mayo): Finanzas Digital", "url": "https://finanzasdigital.com/base-monetaria-venezuela-2026-aumento-liquidez/"},
+    {"texto": "TSJ: NTN24, 30 de noviembre", "url": "https://www.ntn24.com/noticias-actualidad/la-renovacion-del-tsj-no-garantiza-una-transicion-democratica-en-venezuela-abogada-martha-tineo-670054"}
+  ],
+  "nota": "Datos al 3 de diciembre. Producción e inflación de noviembre todavía no publicadas. M2: último dato oficial disponible (mayo)."
 }
