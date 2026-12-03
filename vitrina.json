@@ -1,18 +1,19 @@
 {
-  "edicion": "Martes 24 de noviembre de 2026",
-  "datos_al": "Datos al cierre del lunes 23",
+  "edicion": "Martes 1 de diciembre de 2026",
+  "datos_al": "Datos al cierre del lunes 30",
   "lecturas": [
-    {"titulo": "Lo bueno", "texto": "El jueves se firma en París Argentina LNG, la mayor inversión privada de la historia del país: US$ 51.000 millones para exportar gas natural licuado de Vaca Muerta. Y mañana el Presupuesto 2027 llega al recinto de Diputados."},
-    {"titulo": "Lo que preocupa", "texto": "El riesgo país pasó los 1.000 puntos. El Gobierno lo atribuye a un shock internacional; el mercado, además, duda de cómo se pagarán los vencimientos de 2027. Y Brasil devaluó fuerte: el real perdió cerca de 20% en un mes."},
-    {"titulo": "Competitividad", "texto": "Por primera vez hay propuestas concretas para bajar impuestos provinciales. Nación ofrece pagar la mitad si las provincias eliminan Sellos, y Córdoba y Santa Fe ya anunciaron rebajas para 2027."},
-    {"titulo": "Nuestra lectura", "texto": "El ruido financiero es real, pero la economía real sigue sumando inversiones. Si diciembre trae leyes impositivas provinciales con menos Ingresos Brutos, la industria va a tener por fin una buena noticia."}
+    {"titulo": "La gran noticia", "texto": "Se firmó Argentina LNG. YPF, Eni y XRG confirmaron la mayor inversión privada de la historia del país: US$ 50.750 millones para exportar gas de Vaca Muerta desde 2030."},
+    {"titulo": "El dato que cambia el mapa", "texto": "Por primera vez desde 2021, China le vende a la Argentina más que Brasil: 23,5% de nuestras importaciones entre enero y octubre, contra 21,4% de Brasil (INDEC). Brasil sigue siendo nuestro principal cliente."},
+    {"titulo": "Lo que preocupa", "texto": "El riesgo país rozó los 1.000 puntos y el Gobierno pidió activar US$ 5.000 millones del swap con China para los vencimientos de 2027. Pekín todavía no lo confirmó."},
+    {"titulo": "Competitividad", "texto": "Diciembre es el mes clave: las provincias votan sus leyes tributarias 2027, con rebajas de Ingresos Brutos en Santa Fe, Córdoba y Catamarca. El impuesto al cheque y las tasas municipales siguen sin cambios."},
+    {"titulo": "Nuestra lectura", "texto": "La Argentina tiene dos velocidades. La energía atrae capital como nunca; la industria que compite con China necesita bajar costos ya. A China no se le gana en precio: se le gana con tecnología, diseño, servicio y entrega rápida."}
   ],
   "tablero": [
-    {"indicador": "Riesgo país", "valor": "+1.000 pb"},
-    {"indicador": "Dólar mayorista", "valor": "$ 1.580"},
-    {"indicador": "Oficial / blue", "valor": "$ 1.600 / $ 1.675"},
-    {"indicador": "MEP / CCL", "valor": "$ 1.701 / $ 1.720"},
-    {"indicador": "Inflación (octubre)", "valor": "2,2%"}
+    {"indicador": "Riesgo país", "valor": "985 pb"},
+    {"indicador": "Dólar mayorista", "valor": "$ 1.610"},
+    {"indicador": "Oficial / blue", "valor": "$ 1.630 / $ 1.695"},
+    {"indicador": "MEP / CCL", "valor": "$ 1.657 / $ 1.733"},
+    {"indicador": "Reservas brutas", "valor": "US$ 47.436 M"}
   ],
-  "nota": "Cierre del lunes 23 de noviembre. Fuentes: Ámbito, INDEC y Secretaría de Finanzas."
+  "nota": "Cierre del lunes 30 de noviembre. Fuentes: Canal 26, INDEC, Infobae y Ámbito."
 }
