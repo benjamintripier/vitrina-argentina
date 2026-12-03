@@ -1,54 +1,21 @@
 {
-  "edicion": "Miércoles 25 de noviembre de 2026",
-  "datos_al": "Datos al cierre del martes 24",
+  "edicion": "Jueves 3 de diciembre de 2026",
+  "datos_al": "Datos al 3 de diciembre",
+  "etiqueta": "Informe de situación · martes y viernes",
   "lecturas": [
-    {
-      "titulo": "Lo que se mueve",
-      "texto": "El Gobierno presentó el Plan Venezuela Renace: promete crecer 6,3% por año durante una década, llevar el petróleo a 2,91 millones de barriles diarios en 2036 y reestructurar toda la deuda pública."
-    },
-    {
-      "titulo": "Lo que preocupa",
-      "texto": "Por primera vez en años el Estado reconoce su deuda: US$ 237.544 millones, 242% del PIB. Y el dólar oficial ya pasó los Bs. 920, con más de 200% de suba en el año."
-    },
-    {
-      "titulo": "Lo que mejora",
-      "texto": "La inflación de octubre fue 6,2%, la más baja de 2026, y el petróleo sigue creciendo de a poco, con el Merey por encima de US$ 90."
-    },
-    {
-      "titulo": "El techo: la electricidad",
-      "texto": "Cada barril consume unos 70 kWh. Con la red actual, todo lo que se produce por encima de 800.000 barriles diarios se paga con luz que deja de llegar a hogares, comercios e industrias."
-    },
-    {
-      "titulo": "Nuestra lectura",
-      "texto": "Hay rumbo, pero todavía no hay reglas. Lo que va a mover la aguja en diciembre es la política: el nuevo TSJ, el CNE y el diálogo."
-    }
+    {"titulo": "Lo que se mueve", "texto": "Arrancó la renovación del TSJ, el primer paso de la hoja de ruta hacia elecciones en 2027. Pero juristas como Martha Tineo advierten que un TSJ nuevo no garantiza por sí solo una transición democrática: falta el CNE, la libertad de los presos políticos y una fecha electoral."},
+    {"titulo": "Lo que preocupa", "texto": "El dólar oficial no se detiene: cerró noviembre en Bs. 928,54 y ya supera los Bs. 934. Acumula 211% desde diciembre de 2025. La deuda reconocida sigue en US$ 237.544 millones, 242% del PIB."},
+    {"titulo": "Lo que mejora", "texto": "En noviembre el dólar oficial subió 4,4%, el tercer aumento mensual más bajo del año. Y la OPEP+ mantuvo sus recortes sin cambios: Venezuela sigue exenta de cuotas y el Brent ronda los US$ 95."},
+    {"titulo": "El techo: la electricidad", "texto": "La regla no cambia: cada barril consume unos 70 kWh. Con la red actual, cada barril por encima de 800.000 diarios se paga con luz que deja de llegar a hogares e industrias."},
+    {"titulo": "Nuestra lectura", "texto": "Transición congelada: hay movimiento institucional, pero todavía no hay reglas. Lo que hay que mirar en diciembre es el CNE y la fecha electoral, y en la economía, si la electricidad acompaña al petróleo."}
   ],
   "tablero": [
-    {
-      "indicador": "Petróleo (OPEP, octubre)",
-      "valor": "1,158 M b/d"
-    },
-    {
-      "indicador": "Merey (octubre)",
-      "valor": "US$ 91,66"
-    },
-    {
-      "indicador": "Dólar oficial BCV",
-      "valor": "Bs. 922,56"
-    },
-    {
-      "indicador": "Inflación (octubre)",
-      "valor": "6,2%"
-    },
-    {
-      "indicador": "Inflación interanual",
-      "valor": "376,9%"
-    },
-    {
-      "indicador": "Deuda pública reconocida",
-      "valor": "US$ 237.544 M"
-    }
+    {"indicador": "Dólar oficial BCV (3/12)", "valor": "Bs. 934,30"},
+    {"indicador": "Suba del dólar en noviembre", "valor": "4,4%"},
+    {"indicador": "Suba del dólar en 2026", "valor": "211%"},
+    {"indicador": "Petróleo (OPEP, octubre)", "valor": "1,158 M b/d"},
+    {"indicador": "Inflación (octubre)", "valor": "6,2%"},
+    {"indicador": "Deuda pública reconocida", "valor": "US$ 237.544 M"}
   ],
-  "nota": "Cierre del martes 24 de noviembre. Fuentes: BCV, OPEP (fuentes secundarias) y cifras oficiales del Plan Venezuela Renace.",
-  "etiqueta": "Informe de situación · martes y viernes"
+  "nota": "Tasa BCV al 3 de diciembre (Finanzas Digital, BCV). OPEP+ y Brent: EFE, 29 de noviembre. Producción de noviembre e inflación de noviembre todavía no publicadas."
 }
