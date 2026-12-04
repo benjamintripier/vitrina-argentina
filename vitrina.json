@@ -1,19 +1,20 @@
 {
-  "edicion": "Martes 1 de diciembre de 2026",
-  "datos_al": "Datos al cierre del lunes 30",
+  "edicion": "Viernes 4 de diciembre de 2026",
+  "datos_al": "Datos al cierre del jueves 3",
   "lecturas": [
-    {"titulo": "La gran noticia", "texto": "Se firmó Argentina LNG. YPF, Eni y XRG confirmaron la mayor inversión privada de la historia del país: US$ 50.750 millones para exportar gas de Vaca Muerta desde 2030."},
-    {"titulo": "El dato que cambia el mapa", "texto": "Por primera vez desde 2021, China le vende a la Argentina más que Brasil: 23,5% de nuestras importaciones entre enero y octubre, contra 21,4% de Brasil (INDEC). Brasil sigue siendo nuestro principal cliente."},
-    {"titulo": "Lo que preocupa", "texto": "El riesgo país rozó los 1.000 puntos y el Gobierno pidió activar US$ 5.000 millones del swap con China para los vencimientos de 2027. Pekín todavía no lo confirmó."},
-    {"titulo": "Competitividad", "texto": "Diciembre es el mes clave: las provincias votan sus leyes tributarias 2027, con rebajas de Ingresos Brutos en Santa Fe, Córdoba y Catamarca. El impuesto al cheque y las tasas municipales siguen sin cambios."},
-    {"titulo": "Nuestra lectura", "texto": "La Argentina tiene dos velocidades. La energía atrae capital como nunca; la industria que compite con China necesita bajar costos ya. A China no se le gana en precio: se le gana con tecnología, diseño, servicio y entrega rápida."}
+    {"titulo": "La gran noticia", "texto": "El BID comprometió US$ 6.000 millones para la Argentina en 2027: unos US$ 4.000 millones para Nación y provincias, y US$ 2.000 millones, vía BID Invest, directo a empresas privadas (rutas, energía, logística, minería, agroindustria y crédito pyme)."},
+    {"titulo": "Competitividad", "texto": "La Ciudad de Buenos Aires y Mendoza ya votaron bajas de impuestos para 2027. En la Ciudad, el 90% de las pymes industriales queda exento de Ingresos Brutos; Mendoza baja Sellos 25% y apunta a eliminarlo en 2030."},
+    {"titulo": "Lo que preocupa", "texto": "El riesgo país pasó los 1.000 puntos durante la semana y el jueves cerró en 984. La industria todavía no arranca: según la UIA, en octubre produjo 1,9% menos que hace un año."},
+    {"titulo": "Lo que viene", "texto": "Sesiones extraordinarias todo diciembre: Presupuesto 2027, el acuerdo comercial con Estados Unidos y el Súper RIGI para inversiones en inteligencia artificial, semiconductores y baterías. El próximo examen financiero es el vencimiento de US$ 4.000 millones del 9 de enero."},
+    {"titulo": "Nuestra lectura", "texto": "El crédito internacional acompaña y los distritos empiezan a competir bajando impuestos. Lo que falta es que esa mejora llegue a la fábrica."}
   ],
   "tablero": [
-    {"indicador": "Riesgo país", "valor": "985 pb"},
-    {"indicador": "Dólar mayorista", "valor": "$ 1.610"},
-    {"indicador": "Oficial / blue", "valor": "$ 1.630 / $ 1.695"},
-    {"indicador": "MEP / CCL", "valor": "$ 1.657 / $ 1.733"},
-    {"indicador": "Reservas brutas", "valor": "US$ 47.436 M"}
+    {"indicador": "Riesgo país", "valor": "984 pb"},
+    {"indicador": "S&P Merval", "valor": "81.288 pts"},
+    {"indicador": "Dólar mayorista", "valor": "$ 1.618"},
+    {"indicador": "Oficial / blue", "valor": "$ 1.645 / $ 1.665"},
+    {"indicador": "MEP / CCL", "valor": "$ 1.657 / $ 1.751"},
+    {"indicador": "Liquidación del agro (nov.)", "valor": "US$ 1.976 M"}
   ],
-  "nota": "Cierre del lunes 30 de noviembre. Fuentes: Canal 26, INDEC, Infobae y Ámbito."
+  "nota": "Cierre del jueves 3 de diciembre. Fuentes: Diario UNO, Forbes Argentina, UIA, Infobae y CIARA-CEC."
 }
