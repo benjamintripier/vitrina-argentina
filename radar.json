@@ -1,29 +1,29 @@
 {
-  "edicion": "Viernes 4 de diciembre de 2026",
-  "datos_al": "Datos al 3 de diciembre",
+  "edicion": "Martes 8 de diciembre de 2026",
+  "datos_al": "Datos al 7 de diciembre",
   "etiqueta": "Informe de situación · martes y viernes",
-  "lectura_min": 5,
-  "resumen": "Buen día. Esto es Radar Venezuela, edición del viernes: lo que cambió desde el jueves y qué significa para su empresa. La noticia de la semana es la inflación: el Gobierno anunció 3,7% para noviembre, la más baja en 26 meses y el cuarto mes seguido de un dígito. Es una buena noticia, con dos matices: la anunció Delcy Rodríguez ante la Asamblea Nacional, todavía sin el detalle del BCV, y Ecoanalítica esperaba 4,88%. Lo que sigue igual: el dólar oficial se mueve despacio (Bs. 934,30) y el petróleo cerró noviembre con una caída cercana a 20%. Mi lectura: el bolívar está más tranquilo porque entran dólares del crudo, no porque haya cambiado el modelo. Si el barril no se recupera, la calma de diciembre se pone a prueba en enero. Nos vemos el martes.",
+  "lectura_min": 7,
+  "resumen": "Buen día. Esto es Radar Venezuela, el informe de situación de Venezuela: lo que se mueve en la economía y qué significa para su empresa. La semana dejó dos anuncios de peso. Delcy Rodríguez dijo ante la Asamblea Nacional que buscará un acuerdo amistoso con los acreedores para reestructurar la deuda externa, y que en diciembre habrá indultos a presos políticos. Son señales, todavía sin números: no hay fecha para negociar, ni monto, ni programa con el FMI. Lo que mejora: la inflación de noviembre fue 3,7%, la más baja en 26 meses, y el BCV confirmó 258,2% acumulado en el año. Lo que preocupa: el petróleo no se recupera. El Brent ronda los 90 dólares y el WTI los 83, y de esos dólares depende el bolívar. Mi lectura: la transición sigue congelada, pero el Gobierno empieza a hablarles a los acreedores. Para que la deuda se ordene, el camino sigue siendo el mismo: primero el FMI, después la auditoría y recién entonces el canje. Nos vemos el viernes.",
   "lecturas": [
     {
-      "titulo": "Lo que cambió",
-      "texto": "Inflación de noviembre: 3,7%, la más baja en 26 meses según el anuncio del Gobierno. Sumada a lo acumulado hasta octubre, el año llegaría a cerca de 258%, según el cálculo de Finanzas Digital."
+      "titulo": "Lo que se mueve",
+      "texto": "El Gobierno anunció que buscará un \"acuerdo amistoso\" con los acreedores para reestructurar una deuda de US$ 237.544 millones, 242% del PIB. Todavía no hay fecha, asesores ni monto."
     },
     {
-      "titulo": "El matiz",
-      "texto": "El dato lo dio Delcy Rodríguez ante la Asamblea Nacional; el BCV todavía no publicó el detalle. Ecoanalítica estimaba 4,88%. La tendencia a la baja es clara; el número exacto, hay que confirmarlo."
+      "titulo": "La señal política",
+      "texto": "Delcy Rodríguez prometió indultos en diciembre a presos políticos y a detenidos en situación vulnerable, sin precisar cuántos. Si se concretan, son una condición que pesa en cualquier negociación con Estados Unidos y los acreedores."
     },
     {
-      "titulo": "Por qué bajó",
-      "texto": "Un dólar oficial que subió solo 4,4% en noviembre. Los precios siguen al dólar, y el dólar sigue a los ingresos del petróleo que el BCV vuelca al mercado cambiario."
+      "titulo": "Lo que mejora",
+      "texto": "La inflación de noviembre fue 3,7%, la más baja en 26 meses. El BCV confirmó 258,2% acumulado en el año. El dólar oficial subió apenas 0,2% en la última semana."
     },
     {
-      "titulo": "Lo que hay que mirar",
-      "texto": "El precio del crudo. Con el Brent en torno a 90 dólares y el WTI en 82, entran menos divisas. Si se sostiene, el primer trimestre puede traer un dólar y una inflación más presionados."
+      "titulo": "El techo: la electricidad",
+      "texto": "El propio plan oficial pone en su primera fase normalizar la red eléctrica. Es la confirmación de lo que venimos diciendo: con 70 kWh por barril, sin megavatios no hay más petróleo."
     },
     {
       "titulo": "Nuestra lectura",
-      "texto": "Estabilidad prestada: la inflación baja porque el barril presta dólares. Para que la mejora dure hacen falta reglas, megavatios y un programa con el FMI."
+      "texto": "Hablar de reestructurar no es reestructurar. Primero el FMI, después la auditoría y recién entonces el canje. Saltar pasos solo produce anuncios."
     }
   ],
   "secciones": [
@@ -31,120 +31,128 @@
       "titulo": "1. Para el inversor",
       "items": [
         {
-          "subtitulo": "Riesgo país",
-          "texto": "El EMBI de JP Morgan ubicaba a Venezuela en 4.473 puntos a comienzos de noviembre. Arrancó 2026 en 12.671. Es una caída de casi dos tercios, aunque desde el mínimo de mayo (3.843) volvió a subir unos 630 puntos. Sigue entre los más altos de la región."
+          "subtitulo": "Deuda",
+          "texto": "El martes 1, ante la Asamblea Nacional, Delcy Rodríguez anunció que buscará un acuerdo amistoso con los acreedores para reestructurar la deuda externa: US$ 237.544 millones, 242% del PIB. No dio fecha, monto a reconocer ni asesores. Tampoco hay programa con el FMI."
         },
         {
-          "subtitulo": "Deuda",
-          "texto": "El Estado reconoce US$ 237.544 millones, 242% del PIB, en incumplimiento prolongado. Nuestro orden esperado no cambia: primero el FMI, después la auditoría y recién entonces el canje. Ni la forma ni el porcentaje que se reconocerá están definidos."
+          "subtitulo": "Inversiones anunciadas",
+          "texto": "En el mismo discurso informó 85 acuerdos petroleros con 44 empresas de 16 países, negociaciones con otras 21 compañías y un convenio con Estados Unidos de 17 contratos. Son cifras oficiales, sin montos de inversión publicados."
+        },
+        {
+          "subtitulo": "Riesgo país",
+          "texto": "El último dato público del EMBI es de comienzos de noviembre: 4.473 puntos, contra 12.671 en enero. Habrá que ver cómo reacciona al anuncio de reestructuración."
         },
         {
           "subtitulo": "Reservas",
-          "texto": "Las reservas internacionales cerraron la semana del 27 de noviembre en US$ 12.361 millones: 7,1% menos que al cierre de 2025. El BCV está usando dólares para sostener la moneda."
+          "texto": "US$ 12.361 millones al 27 de noviembre, 7,1% menos que al cierre de 2025. Sin dato nuevo publicado desde entonces."
         }
       ],
-      "lectura": "El mercado ya descuenta la transición, pero no la seguridad jurídica. Ese es el próximo salto y depende de la política, no de la economía."
+      "lectura": "Un acreedor no negocia con anuncios: negocia con cifras auditadas y con un programa del FMI que las respalde. Hasta que eso exista, el anuncio vale como intención."
     },
     {
       "titulo": "2. Petróleo: el motor y su techo",
       "items": [
         {
           "subtitulo": "Producción",
-          "texto": "En octubre, las fuentes secundarias de la OPEP midieron 1,158 millones de barriles diarios; el Gobierno informó 1,22 millones, el noveno mes seguido de subida. Las exportaciones crecieron 33% y superan 1,07 millones de barriles diarios. Los datos de noviembre salen a mediados de diciembre."
+          "texto": "Último dato: 1,158 millones de barriles diarios en octubre según las fuentes secundarias de la OPEP; el Gobierno informó 1,22 millones. Los datos de noviembre salen a mediados de diciembre."
         },
         {
           "subtitulo": "Precio",
-          "texto": "Noviembre fue un mes malo: el Brent cerró en torno a US$ 90 y el WTI a US$ 82, con pérdidas cercanas a 20% en el mes. La OPEP+ mantuvo sus recortes hasta junio de 2027; Venezuela sigue exenta de cuotas."
+          "texto": "El viernes 4, el Brent rondaba US$ 90,5 y el WTI US$ 83,3, con mayores inventarios en Estados Unidos. El Brent iba a cerrar la semana con una baja cercana a 4%. Después del −20% de noviembre, no hay rebote."
         },
         {
           "subtitulo": "La electricidad",
-          "texto": "La demanda superó los 17.000 MW, un nivel que no se veía en una década. Los cortes van de 6 a más de 10 horas diarias, con zonas de Táchira y Maracay que pasan uno o dos días sin luz. Con 70 kWh por barril, producir 1,16 millones de barriles exige unos 3.400 MW solo para el petróleo."
+          "texto": "El plan oficial pone como primera fase normalizar la red eléctrica. Con 70 kWh por barril, sostener 1,16 millones de barriles exige unos 3.400 MW solo para el petróleo, en un sistema con cortes de 6 a 10 horas diarias."
         }
       ],
-      "lectura": "Menos precio y el mismo techo eléctrico: 2027 no se gana sumando barriles, sino sumando megavatios."
+      "lectura": "Los 85 acuerdos petroleros son barriles en el papel. Cada barril nuevo necesita megavatios nuevos: ahí está el verdadero cronograma de 2027."
     },
     {
       "titulo": "3. Dólar y dinero",
       "items": [
         {
           "subtitulo": "Oficial",
-          "texto": "El BCV fijó Bs. 934,30 para el 3 de diciembre, apenas 0,2% más que el día anterior (932,09). En noviembre subió 4,4% y en el año acumula 211%."
+          "texto": "El BCV fijó Bs. 936,35 para el lunes 7 de diciembre: 0,2% más que una semana antes. En noviembre subió 4,4%. Algunos analistas esperan Bs. 1.100 antes de fin de año."
         },
         {
           "subtitulo": "Paralelo",
-          "texto": "La brecha con el paralelo bajó de cerca de 50% en enero a alrededor de 15% en noviembre (mínimo de 13,4% según Summa). Detrás está la Cuenta Custodia: de US$ 12.263 millones recibidos por la venta tutelada de petróleo hasta septiembre, el BCV ya pidió 98,7% para el mercado cambiario."
+          "texto": "El 4 de diciembre el paralelo cotizaba entre Bs. 1.084 y 1.087, según NTN24. Contra el oficial de ese día (Bs. 935,48), la brecha es de alrededor de 16%."
         },
         {
-          "subtitulo": "Liquidez (M2)",
-          "texto": "El BCV no publica con regularidad la liquidez. El último dato disponible, de mayo, era de Bs. 1,95 billones, 117% más que en diciembre de 2025. Con un M2 que crece más rápido que los dólares disponibles, el ancla del bolívar depende del petróleo."
+          "subtitulo": "Liquidez (M2) y Cuenta Custodia",
+          "texto": "El BCV no publica la liquidez con regularidad: el último dato, de mayo, era Bs. 1,95 billones. La calma cambiaria se apoya en los dólares de la venta de crudo que se vuelcan al mercado a través de la Cuenta Custodia."
         }
       ],
-      "lectura": "El bolívar está atado al barril. Si el crudo sigue en 80-90 dólares, habrá menos divisas para el mercado en el primer trimestre."
+      "lectura": "El dólar está quieto porque entran dólares del petróleo. Con el barril en 83-90, la pregunta para enero es cuántas divisas habrá para vender."
     },
     {
       "titulo": "4. Para la clase media",
       "items": [
         {
           "subtitulo": "Precios",
-          "texto": "La inflación de noviembre fue 3,7%, según anunció el Gobierno el 1 de diciembre: la más baja en 26 meses, después del 6,2% de octubre. Ecoanalítica estimaba 4,88% y proyecta cerrar 2026 en torno a 279% interanual. La interanual oficial de noviembre todavía no se publicó (octubre: 376,9%)."
+          "texto": "La inflación de noviembre fue 3,7%, la más baja en 26 meses, y el acumulado del año llegó a 258,2% según el BCV. El Gobierno proyecta cerrar 2026 en torno a 280%; el FMI estimaba 467,9%. La interanual de noviembre todavía no se publicó."
         },
         {
           "subtitulo": "Ingresos y servicios",
-          "texto": "El salario mínimo sigue en Bs. 130 desde 2022 y el ingreso se paga en bonos. Los cortes de luz alteran la rutina de hogares y comercios: en septiembre hubo 531 protestas por fallas eléctricas."
+          "texto": "El salario mínimo sigue en Bs. 130 desde 2022 y el ingreso llega en bonos. Diciembre trae más consumo y más demanda eléctrica: los cortes siguen alterando la rutina de hogares y comercios."
         }
       ],
-      "lectura": "Precios más tranquilos alivian a las familias, pero el ingreso sigue en bonos y la luz sigue cortándose. La mejora se siente en la góndola, no todavía en el salario."
+      "lectura": "Precios más quietos ayudan a planificar las compras de diciembre. Pero sin salario real ni luz estable, la mejora se siente poco en el bolsillo."
     },
     {
       "titulo": "5. Política y transición",
       "items": [
         {
-          "subtitulo": "TSJ",
-          "texto": "La renovación del Tribunal Supremo abre la hoja de ruta: TSJ, CNE, vacancia y elecciones. Para juristas como Martha Tineo, no garantiza por sí sola una transición democrática."
+          "subtitulo": "Indultos",
+          "texto": "Delcy Rodríguez anunció indultos en diciembre para presos políticos y detenidos en situación vulnerable. No precisó cuántos ni cuándo."
         },
         {
-          "subtitulo": "Estados Unidos",
-          "texto": "Sigue controlando el petróleo y la cuenta donde se depositan sus ingresos. La relación con el FMI se restableció en abril, todavía sin programa."
+          "subtitulo": "TSJ y CNE",
+          "texto": "Sigue la renovación del Tribunal Supremo, primer paso de la hoja de ruta. Falta el CNE y falta la fecha electoral de 2027."
+        },
+        {
+          "subtitulo": "Estados Unidos y el FMI",
+          "texto": "Estados Unidos sigue controlando el petróleo y la cuenta donde se depositan sus ingresos: es una relación de subordinación. Con el FMI hay relación desde abril, todavía sin programa."
         }
       ],
-      "lectura": "La esperanza está en una elección presidencial con reglas claras. Hasta entonces, la seguridad jurídica no cambia."
+      "lectura": "Indultos y TSJ son gestos que mueven la aguja. La transición se destraba con un CNE confiable y una fecha de elecciones: ese es el anuncio que todavía no llegó."
     }
   ],
   "tablero": [
     {
-      "indicador": "Dólar oficial BCV (3/12)",
-      "valor": "Bs. 934,30",
-      "comentario": "+4,4% en noviembre; +211% en 2026"
+      "indicador": "Dólar oficial BCV (7/12)",
+      "valor": "Bs. 936,35",
+      "comentario": "+0,2% en la semana; +4,4% en noviembre"
     },
     {
-      "indicador": "Brecha con el paralelo (nov)",
-      "valor": "≈ 15%",
-      "comentario": "Era ≈ 50% en enero"
+      "indicador": "Dólar paralelo (4/12)",
+      "valor": "Bs. 1.084-1.087",
+      "comentario": "Brecha ≈ 16% con el oficial"
     },
     {
       "indicador": "Liquidez M2 (mayo)",
       "valor": "Bs. 1,95 billones",
-      "comentario": "Último dato publicado; +117% vs dic-2025"
+      "comentario": "Último dato publicado; sin actualización"
     },
     {
       "indicador": "Reservas internacionales (27/11)",
       "valor": "US$ 12.361 M",
-      "comentario": "−7,1% en el año"
+      "comentario": "−7,1% en el año; sin dato nuevo"
     },
     {
       "indicador": "Riesgo país EMBI (2/11)",
       "valor": "4.473 pb",
-      "comentario": "12.671 pb en enero"
+      "comentario": "12.671 pb en enero; sin dato nuevo"
     },
     {
-      "indicador": "Brent (30/11)",
-      "valor": "US$ 90,44",
-      "comentario": "≈ −20% en noviembre"
+      "indicador": "Brent (4/12)",
+      "valor": "US$ 90,50",
+      "comentario": "≈ −4% en la semana"
     },
     {
-      "indicador": "WTI (30/11)",
-      "valor": "US$ 82,40",
-      "comentario": "≈ −20% en noviembre"
+      "indicador": "WTI (4/12)",
+      "valor": "US$ 83,29",
+      "comentario": "Estable en la semana"
     },
     {
       "indicador": "Merey (octubre)",
@@ -154,80 +162,92 @@
     {
       "indicador": "Producción OPEP (octubre)",
       "valor": "1,158 M b/d",
-      "comentario": "Gobierno: 1,22 M b/d"
+      "comentario": "Gobierno: 1,22 M b/d; noviembre a mediados de diciembre"
     },
     {
       "indicador": "Oro (1/12)",
       "valor": "US$ 3.656,89 /oz",
-      "comentario": "−6% en noviembre"
+      "comentario": "Último dato relevado"
     },
     {
       "indicador": "Inflación (noviembre)",
       "valor": "3,7%",
-      "comentario": "Anuncio del Gobierno; la más baja en 26 meses"
+      "comentario": "Acumulada 258,2% (BCV); interanual sin publicar"
     },
     {
       "indicador": "Deuda pública reconocida",
       "valor": "US$ 237.544 M",
-      "comentario": "242% del PIB"
+      "comentario": "242% del PIB; Gobierno anuncia reestructuración"
     }
   ],
   "semaforo": [
     {
       "area": "Petróleo",
       "estado": "Atención",
-      "desafio": "Precio −20% en noviembre.",
-      "oportunidad": "Producción y exportaciones en alza."
+      "desafio": "Brent en 90 y WTI en 83, sin rebote.",
+      "oportunidad": "85 acuerdos petroleros anunciados."
     },
     {
       "area": "Electricidad",
       "estado": "Alerta",
-      "desafio": "Cortes de 6 a 10 horas y demanda récord.",
-      "oportunidad": "Inversión en generación como negocio prioritario."
+      "desafio": "Cortes de 6 a 10 horas diarias.",
+      "oportunidad": "La red es la primera fase del plan oficial."
     },
     {
       "area": "Cambio",
       "estado": "Atención",
       "desafio": "Depende de los dólares del crudo.",
-      "oportunidad": "Brecha en mínimos del año."
+      "oportunidad": "Oficial casi quieto; brecha ≈ 16%."
     },
     {
       "area": "Deuda",
       "estado": "Atención",
-      "desafio": "242% del PIB, sin programa del FMI.",
-      "oportunidad": "Riesgo país muy por debajo de enero."
+      "desafio": "242% del PIB, sin FMI ni auditoría.",
+      "oportunidad": "El Gobierno habla de acuerdo con acreedores."
     },
     {
       "area": "Política",
       "estado": "Alerta",
       "desafio": "Sin CNE ni fecha electoral.",
-      "oportunidad": "La renovación del TSJ abre la hoja de ruta."
+      "oportunidad": "Indultos anunciados y TSJ en renovación."
     }
   ],
   "que_hacer": [
-    "Planifique el primer trimestre con un dólar más presionado si el crudo no se recupera.",
-    "Asegure su energía: planta propia, turnos y contratos que contemplen cortes.",
-    "Explore con capital chico y rápido: franquicias, servicios y nichos, sin comprometer activos grandes.",
-    "Siga mes a mes la producción de la OPEP y, sobre todo, los megavatios nuevos que entran al sistema."
+    "Si su empresa tiene acreencias con el Estado o PDVSA, ordene hoy la documentación: en una reestructuración, gana quien puede probar lo que le deben.",
+    "Planifique enero con un dólar más presionado si el barril no sube.",
+    "Asegure su energía para diciembre: más consumo es más demanda eléctrica y más cortes.",
+    "Si busca ser proveedor de los nuevos contratos petroleros, prepare certificaciones y capacidad de respuesta: esos clientes eligen por plazo y seguridad."
   ],
   "agenda": [
-    "Próximos días: el BCV publica el detalle de la inflación de noviembre (interanual y acumulada).",
+    "Diciembre: indultos anunciados por el Gobierno y avance de la renovación del TSJ.",
+    "Próximos días: interanual de la inflación de noviembre (BCV).",
     "Mediados de diciembre: informe mensual de la OPEP con la producción de noviembre.",
-    "Diciembre: avance de la renovación del TSJ y posible designación del CNE.",
     "Martes 15 de diciembre, 20 h Buenos Aires / 19 h Caracas: segundo webinar \"Análisis del entorno venezolano y perspectivas para el año 2027\"."
   ],
   "fuentes": [
     {
-      "texto": "Inflación de noviembre: Finanzas Digital, 1 de diciembre",
-      "url": "https://finanzasdigital.com/gobierno-registra-inflacion-noviembre-2026-venezuela/"
+      "texto": "Reestructuración de deuda e indultos: La República/AFP, 2 de diciembre",
+      "url": "https://www.larepublica.co/globoeconomia/delcy-rodriguez-anuncia-indultos-a-presos-politicos-y-plan-para-reestructurar-deuda-externa-de-venezuela-4538690"
     },
     {
-      "texto": "Estimación de Ecoanalítica: Finanzas Digital, 26 de noviembre",
-      "url": "https://finanzasdigital.com/ecoanalitica-estima-inflacion-noviembre-2026/"
+      "texto": "Plan económico en tres fases: Rio Times, 2 de diciembre",
+      "url": "https://www.riotimesonline.com/venezuela-three-phase-recovery-plan-debt-quake"
     },
     {
-      "texto": "Tasa BCV y dólar en noviembre: Finanzas Digital, 30 de noviembre",
-      "url": "https://finanzasdigital.com/dolar-bcv-sube-noviembre-tercer-menor-aumento-2026/"
+      "texto": "Inflación de noviembre y acumulada: Portafolio, 2 de diciembre",
+      "url": "https://www.portafolio.co/internacional/inflacion-en-venezuela-baja-al-3-7-en-noviembre-y-alcanza-su-menor-nivel-en-mas-de-dos-anos-507587"
+    },
+    {
+      "texto": "Tasa BCV del 7 de diciembre: Finanzas Digital",
+      "url": "https://finanzasdigital.com/tasa-de-cambio-bcv-07-diciembre-2026/"
+    },
+    {
+      "texto": "Dólar oficial y paralelo: NTN24, 4 de diciembre",
+      "url": "https://www.ntn24.com/noticias-economia/dolar-oficial-en-venezuela-vuelve-a-subir-asi-cotiza-este-4-de-diciembre-671350"
+    },
+    {
+      "texto": "Brent y WTI: La República/Reuters, 4 de diciembre",
+      "url": "https://www.larepublica.co/globoeconomia/brent-cede-de-barrera-de-us-91-ante-mayores-inventarios-de-estados-unidos-4540619"
     },
     {
       "texto": "Reservas internacionales: Finanzas Digital, 30 de noviembre",
@@ -238,27 +258,11 @@
       "url": "https://lapatilla.com/2026/11/04/riesgo-pais-de-venezuela-alcanza-los-4-473-puntos-y-se-mantiene-entre-los-mas-altos-de-latinoamerica/"
     },
     {
-      "texto": "Riesgo país en 2026: Bloomberg Línea, 16 de septiembre",
-      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/venezuela-reduce-a-la-mitad-su-riesgo-pais-en-2026-que-hay-detras-de-la-caida/"
-    },
-    {
-      "texto": "Petróleo en noviembre: Times Brasil/CNBC, 30 de noviembre",
-      "url": "https://timesbrasil.com.br/mundo/petroleo/petroleo-recua-e-acumula-perdas-de-quase-20-em-novembro/"
-    },
-    {
-      "texto": "OPEP+: El Diario/EFE, 29 de noviembre",
-      "url": "https://eldiario.com/2026/11/29/opep-oferta-petrolera-primeros-meses-2027/"
-    },
-    {
       "texto": "Crisis eléctrica: El Diario, 28 de noviembre",
       "url": "https://eldiario.com/2026/11/28/crisis-electrica-venezuela-3/"
     },
     {
-      "texto": "Cuenta Custodia y brecha: La Patilla/El País, 17 de noviembre",
-      "url": "https://lapatilla.com/2026/11/17/venezuela-destina-a-sostener-su-moneda-los-12-000-millones-de-la-venta-tutelada-de-petroleo/"
-    },
-    {
-      "texto": "Producción, exportaciones y brecha (Summa): La República, 30 de noviembre",
+      "texto": "Producción y exportaciones: La República, 30 de noviembre",
       "url": "https://www.larepublica.co/globoeconomia/recuperacion-venezolana-se-ve-en-dolares-exportaciones-y-el-comercio-4536439"
     },
     {
@@ -268,11 +272,7 @@
     {
       "texto": "Liquidez monetaria (mayo): Finanzas Digital",
       "url": "https://finanzasdigital.com/base-monetaria-venezuela-2026-aumento-liquidez/"
-    },
-    {
-      "texto": "TSJ: NTN24, 30 de noviembre",
-      "url": "https://www.ntn24.com/noticias-actualidad/la-renovacion-del-tsj-no-garantiza-una-transicion-democratica-en-venezuela-abogada-martha-tineo-670054"
     }
   ],
-  "nota": "Datos al 3 de diciembre. Inflación de noviembre: anuncio del Gobierno, pendiente el detalle del BCV. Producción de noviembre todavía no publicada. M2: último dato oficial disponible (mayo)."
+  "nota": "Datos al 7 de diciembre. Reservas, riesgo país, M2, Merey y producción: último dato publicado, con su fecha. Interanual de noviembre todavía sin publicar."
 }
