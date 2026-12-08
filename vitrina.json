@@ -1,20 +1,20 @@
 {
-  "edicion": "Viernes 4 de diciembre de 2026",
-  "datos_al": "Datos al cierre del jueves 3",
+  "edicion": "Martes 8 de diciembre de 2026",
+  "datos_al": "Datos al cierre del lunes 7",
   "lecturas": [
-    {"titulo": "La gran noticia", "texto": "El BID comprometió US$ 6.000 millones para la Argentina en 2027: unos US$ 4.000 millones para Nación y provincias, y US$ 2.000 millones, vía BID Invest, directo a empresas privadas (rutas, energía, logística, minería, agroindustria y crédito pyme)."},
-    {"titulo": "Competitividad", "texto": "La Ciudad de Buenos Aires y Mendoza ya votaron bajas de impuestos para 2027. En la Ciudad, el 90% de las pymes industriales queda exento de Ingresos Brutos; Mendoza baja Sellos 25% y apunta a eliminarlo en 2030."},
-    {"titulo": "Lo que preocupa", "texto": "El riesgo país pasó los 1.000 puntos durante la semana y el jueves cerró en 984. La industria todavía no arranca: según la UIA, en octubre produjo 1,9% menos que hace un año."},
-    {"titulo": "Lo que viene", "texto": "Sesiones extraordinarias todo diciembre: Presupuesto 2027, el acuerdo comercial con Estados Unidos y el Súper RIGI para inversiones en inteligencia artificial, semiconductores y baterías. El próximo examen financiero es el vencimiento de US$ 4.000 millones del 9 de enero."},
-    {"titulo": "Nuestra lectura", "texto": "El crédito internacional acompaña y los distritos empiezan a competir bajando impuestos. Lo que falta es que esa mejora llegue a la fábrica."}
+    {"titulo": "La gran noticia", "texto": "Las grandes inversiones empiezan a derramar en las pymes: en la segunda ronda de negocios del RIGI, más de 2.600 proveedores argentinos se sentaron con 56 empresas compradoras. El Súper RIGI limita Ingresos Brutos a 0,5% en las provincias que adhieran."},
+    {"titulo": "El dato que ilusiona", "texto": "Vaca Muerta batió otro récord: 723.929 barriles diarios en octubre, 23,3% más que un año atrás. Las exportaciones de energía superan los US$ 14.000 millones en el año, con una suba de 57%."},
+    {"titulo": "Lo que preocupa", "texto": "La OCDE prevé que la inversión total caiga 9,2% en 2026 y el consumo privado 0,9%. En los comercios pyme, las ventas de alimentos cayeron 4,1% en noviembre (CAME)."},
+    {"titulo": "Brasil y China", "texto": "Milei asumió la presidencia del Mercosur pidiendo libertad para negociar acuerdos propios; Lula lo llamó una \"línea roja\". China ya desplazó a la Argentina como primer proveedor de vehículos de Brasil."},
+    {"titulo": "Nuestra lectura", "texto": "El país tiene un motor que funciona, la energía, y una herramienta para que arrastre a más empresas. El desafío es que el beneficio no quede solo en los grandes: la pyme que les vende sigue pagando impuesto al cheque y tasas municipales."}
   ],
   "tablero": [
-    {"indicador": "Riesgo país", "valor": "984 pb"},
-    {"indicador": "S&P Merval", "valor": "81.288 pts"},
-    {"indicador": "Dólar mayorista", "valor": "$ 1.618"},
-    {"indicador": "Oficial / blue", "valor": "$ 1.645 / $ 1.665"},
-    {"indicador": "MEP / CCL", "valor": "$ 1.657 / $ 1.751"},
-    {"indicador": "Liquidación del agro (nov.)", "valor": "US$ 1.976 M"}
+    {"indicador": "Riesgo país", "valor": "942 pb"},
+    {"indicador": "Dólar mayorista", "valor": "$ 1.621"},
+    {"indicador": "Oficial / blue", "valor": "$ 1.645 / $ 1.660"},
+    {"indicador": "MEP / CCL", "valor": "$ 1.662 / $ 1.769"},
+    {"indicador": "Reservas brutas (4/12)", "valor": "US$ 49.251 M"},
+    {"indicador": "Compras del BCRA (2026)", "valor": "US$ 16.610 M"}
   ],
-  "nota": "Cierre del jueves 3 de diciembre. Fuentes: Diario UNO, Forbes Argentina, UIA, Infobae y CIARA-CEC."
+  "nota": "Cierre del lunes 7 de diciembre, con poca operatoria por el fin de semana largo. Fuentes: Elonce, Infobae, OCDE, CAME y Subsecretaría de Hidrocarburos."
 }
