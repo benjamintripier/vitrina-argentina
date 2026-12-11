@@ -1,29 +1,29 @@
 {
-  "edicion": "Martes 8 de diciembre de 2026",
-  "datos_al": "Datos al 7 de diciembre",
+  "edicion": "Viernes 11 de diciembre de 2026",
+  "datos_al": "Datos al 10 de diciembre",
   "etiqueta": "Informe de situación · martes y viernes",
-  "lectura_min": 7,
-  "resumen": "Buen día. Esto es Radar Venezuela, el informe de situación de Venezuela: lo que se mueve en la economía y qué significa para su empresa. La semana dejó dos anuncios de peso. Delcy Rodríguez dijo ante la Asamblea Nacional que buscará un acuerdo amistoso con los acreedores para reestructurar la deuda externa, y que en diciembre habrá indultos a presos políticos. Son señales, todavía sin números: no hay fecha para negociar, ni monto, ni programa con el FMI. Lo que mejora: la inflación de noviembre fue 3,7%, la más baja en 26 meses, y el BCV confirmó 258,2% acumulado en el año. Lo que preocupa: el petróleo no se recupera. El Brent ronda los 90 dólares y el WTI los 83, y de esos dólares depende el bolívar. Mi lectura: la transición sigue congelada, pero el Gobierno empieza a hablarles a los acreedores. Para que la deuda se ordene, el camino sigue siendo el mismo: primero el FMI, después la auditoría y recién entonces el canje. Nos vemos el viernes.",
+  "lectura_min": 5,
+  "resumen": "Buen día. Esto es Radar Venezuela, edición del viernes: lo que cambió desde el martes y qué significa para su empresa. Lo que se mueve: el dólar oficial sigue subiendo de a poco y llegó a Bs. 938,40. El paralelo, en cambio, ya pasó los 1.100 bolívares en Binance, y la brecha se abrió a más de 17%. Lo que preocupa: el petróleo no levanta. El miércoles el Brent cerró en 89,70 dólares y el WTI en 82, con más inventarios en Estados Unidos. En la política, el Gobierno pidió a la Fiscalía y a una comisión que definan quiénes recibirán los indultos anunciados. Foro Penal cuenta más de 300 presos políticos y pide transparencia. Mi lectura: la brecha es el termómetro. Cuando el barril no acompaña, los dólares del crudo no alcanzan y la presión aparece primero en el paralelo. Diciembre, con más demanda de divisas, la pone a prueba. Nos vemos el martes.",
   "lecturas": [
     {
       "titulo": "Lo que se mueve",
-      "texto": "El Gobierno anunció que buscará un \"acuerdo amistoso\" con los acreedores para reestructurar una deuda de US$ 237.544 millones, 242% del PIB. Todavía no hay fecha, asesores ni monto."
+      "texto": "El paralelo superó los Bs. 1.100 en Binance el miércoles 9, contra Bs. 937 del oficial: una brecha de 17,4%. Hace una semana rondaba 16%."
     },
     {
-      "titulo": "La señal política",
-      "texto": "Delcy Rodríguez prometió indultos en diciembre a presos políticos y a detenidos en situación vulnerable, sin precisar cuántos. Si se concretan, son una condición que pesa en cualquier negociación con Estados Unidos y los acreedores."
+      "titulo": "Lo que preocupa",
+      "texto": "El Brent cerró el miércoles en US$ 89,70 y el WTI en US$ 82,01, con más inventarios en Estados Unidos. Sin rebote del barril, entran menos dólares para sostener el bolívar."
     },
     {
       "titulo": "Lo que mejora",
-      "texto": "La inflación de noviembre fue 3,7%, la más baja en 26 meses. El BCV confirmó 258,2% acumulado en el año. El dólar oficial subió apenas 0,2% en la última semana."
+      "texto": "El dólar oficial sube despacio: 0,2% en la semana. Y la inflación de noviembre, 3,7%, sigue siendo la más baja en 26 meses."
     },
     {
       "titulo": "El techo: la electricidad",
-      "texto": "El propio plan oficial pone en su primera fase normalizar la red eléctrica. Es la confirmación de lo que venimos diciendo: con 70 kWh por barril, sin megavatios no hay más petróleo."
+      "texto": "Diciembre trae más consumo y más demanda eléctrica. Con 70 kWh por barril, cada barril extra compite con la luz de hogares y comercios."
     },
     {
       "titulo": "Nuestra lectura",
-      "texto": "Hablar de reestructurar no es reestructurar. Primero el FMI, después la auditoría y recién entonces el canje. Saltar pasos solo produce anuncios."
+      "texto": "La brecha es el termómetro de la confianza. Que se abra en diciembre, con el barril quieto, avisa que la calma cambiaria depende de cuántos dólares del crudo lleguen al mercado."
     }
   ],
   "secciones": [
@@ -32,7 +32,7 @@
       "items": [
         {
           "subtitulo": "Deuda",
-          "texto": "El martes 1, ante la Asamblea Nacional, Delcy Rodríguez anunció que buscará un acuerdo amistoso con los acreedores para reestructurar la deuda externa: US$ 237.544 millones, 242% del PIB. No dio fecha, monto a reconocer ni asesores. Tampoco hay programa con el FMI."
+          "texto": "El anuncio de reestructuración del 1 de diciembre no tuvo novedades esta semana: no hay fecha, asesores ni monto a reconocer. La deuda sigue en US$ 237.544 millones, 242% del PIB, sin programa del FMI."
         },
         {
           "subtitulo": "Inversiones anunciadas",
@@ -40,7 +40,7 @@
         },
         {
           "subtitulo": "Riesgo país",
-          "texto": "El último dato público del EMBI es de comienzos de noviembre: 4.473 puntos, contra 12.671 en enero. Habrá que ver cómo reacciona al anuncio de reestructuración."
+          "texto": "No hay dato nuevo del EMBI: el último público, de comienzos de noviembre, era 4.473 puntos, contra 12.671 en enero."
         },
         {
           "subtitulo": "Reservas",
@@ -58,32 +58,32 @@
         },
         {
           "subtitulo": "Precio",
-          "texto": "El viernes 4, el Brent rondaba US$ 90,5 y el WTI US$ 83,3, con mayores inventarios en Estados Unidos. El Brent iba a cerrar la semana con una baja cercana a 4%. Después del −20% de noviembre, no hay rebote."
+          "texto": "El miércoles 9, el Brent cerró en US$ 89,70 (−1,2%) y el WTI en US$ 82,01 (−0,3%). Los inventarios de crudo en Estados Unidos subieron 2,4 millones de barriles, más del triple de lo esperado. Morgan Stanley bajó a US$ 95 su previsión de Brent para el primer trimestre de 2027."
         },
         {
           "subtitulo": "La electricidad",
           "texto": "El plan oficial pone como primera fase normalizar la red eléctrica. Con 70 kWh por barril, sostener 1,16 millones de barriles exige unos 3.400 MW solo para el petróleo, en un sistema con cortes de 6 a 10 horas diarias."
         }
       ],
-      "lectura": "Los 85 acuerdos petroleros son barriles en el papel. Cada barril nuevo necesita megavatios nuevos: ahí está el verdadero cronograma de 2027."
+      "lectura": "El barril se estacionó entre 82 y 90 dólares. Para Venezuela, eso significa menos divisas en enero, justo cuando más se necesitan."
     },
     {
       "titulo": "3. Dólar y dinero",
       "items": [
         {
           "subtitulo": "Oficial",
-          "texto": "El BCV fijó Bs. 936,35 para el lunes 7 de diciembre: 0,2% más que una semana antes. En noviembre subió 4,4%. Algunos analistas esperan Bs. 1.100 antes de fin de año."
+          "texto": "El BCV fijó Bs. 938,40 para el 10 de diciembre, 0,2% más que el lunes 7 (Bs. 936,35). El ritmo diario es de entre 0,04% y 0,11%."
         },
         {
           "subtitulo": "Paralelo",
-          "texto": "El 4 de diciembre el paralelo cotizaba entre Bs. 1.084 y 1.087, según NTN24. Contra el oficial de ese día (Bs. 935,48), la brecha es de alrededor de 16%."
+          "texto": "El miércoles 9, el dólar en Binance cotizó Bs. 1.100,06, contra Bs. 937,35 del oficial: una brecha de 17,4%, según Monitor Dólar. El 4 de diciembre rondaba 16%."
         },
         {
           "subtitulo": "Liquidez (M2) y Cuenta Custodia",
           "texto": "El BCV no publica la liquidez con regularidad: el último dato, de mayo, era Bs. 1,95 billones. La calma cambiaria se apoya en los dólares de la venta de crudo que se vuelcan al mercado a través de la Cuenta Custodia."
         }
       ],
-      "lectura": "El dólar está quieto porque entran dólares del petróleo. Con el barril en 83-90, la pregunta para enero es cuántas divisas habrá para vender."
+      "lectura": "El oficial se mueve con freno de mano; el paralelo, no. Cuando la brecha se abre, los precios terminan siguiendo al paralelo: hay que mirarla semana a semana."
     },
     {
       "titulo": "4. Para la clase media",
@@ -94,7 +94,7 @@
         },
         {
           "subtitulo": "Ingresos y servicios",
-          "texto": "El salario mínimo sigue en Bs. 130 desde 2022 y el ingreso llega en bonos. Diciembre trae más consumo y más demanda eléctrica: los cortes siguen alterando la rutina de hogares y comercios."
+          "texto": "El salario mínimo sigue en Bs. 130 desde 2022 y el ingreso llega en bonos. Con el paralelo arriba de Bs. 1.100, los precios que se fijan en divisas encarecen las compras de fin de año."
         }
       ],
       "lectura": "Precios más quietos ayudan a planificar las compras de diciembre. Pero sin salario real ni luz estable, la mejora se siente poco en el bolsillo."
@@ -104,7 +104,7 @@
       "items": [
         {
           "subtitulo": "Indultos",
-          "texto": "Delcy Rodríguez anunció indultos en diciembre para presos políticos y detenidos en situación vulnerable. No precisó cuántos ni cuándo."
+          "texto": "El 3 de diciembre, Delcy Rodríguez pidió a la Fiscalía, al programa de paz y a una comisión de justicia que definan los criterios y los beneficiarios. Todavía no hay lista ni fecha. Foro Penal cuenta más de 300 presos políticos y pide priorizar a enfermos, mujeres y detenidos sin juicio por más de dos años."
         },
         {
           "subtitulo": "TSJ y CNE",
@@ -115,19 +115,19 @@
           "texto": "Estados Unidos sigue controlando el petróleo y la cuenta donde se depositan sus ingresos: es una relación de subordinación. Con el FMI hay relación desde abril, todavía sin programa."
         }
       ],
-      "lectura": "Indultos y TSJ son gestos que mueven la aguja. La transición se destraba con un CNE confiable y una fecha de elecciones: ese es el anuncio que todavía no llegó."
+      "lectura": "Un indulto sin lista ni criterios es una promesa. Si se cumple antes de fin de año, es una señal real hacia Washington y los acreedores; si no, se suma a los anuncios pendientes."
     }
   ],
   "tablero": [
     {
-      "indicador": "Dólar oficial BCV (7/12)",
-      "valor": "Bs. 936,35",
-      "comentario": "+0,2% en la semana; +4,4% en noviembre"
+      "indicador": "Dólar oficial BCV (10/12)",
+      "valor": "Bs. 938,40",
+      "comentario": "+0,2% desde el 7/12"
     },
     {
-      "indicador": "Dólar paralelo (4/12)",
-      "valor": "Bs. 1.084-1.087",
-      "comentario": "Brecha ≈ 16% con el oficial"
+      "indicador": "Dólar paralelo Binance (9/12)",
+      "valor": "Bs. 1.100,06",
+      "comentario": "Brecha 17,4% (≈ 16% el 4/12)"
     },
     {
       "indicador": "Liquidez M2 (mayo)",
@@ -145,14 +145,14 @@
       "comentario": "12.671 pb en enero; sin dato nuevo"
     },
     {
-      "indicador": "Brent (4/12)",
-      "valor": "US$ 90,50",
-      "comentario": "≈ −4% en la semana"
+      "indicador": "Brent (9/12)",
+      "valor": "US$ 89,70",
+      "comentario": "−1,2% en el día; sin rebote"
     },
     {
-      "indicador": "WTI (4/12)",
-      "valor": "US$ 83,29",
-      "comentario": "Estable en la semana"
+      "indicador": "WTI (9/12)",
+      "valor": "US$ 82,01",
+      "comentario": "−0,3% en el día"
     },
     {
       "indicador": "Merey (octubre)",
@@ -196,8 +196,8 @@
     {
       "area": "Cambio",
       "estado": "Atención",
-      "desafio": "Depende de los dólares del crudo.",
-      "oportunidad": "Oficial casi quieto; brecha ≈ 16%."
+      "desafio": "Brecha en 17,4% y paralelo sobre Bs. 1.100.",
+      "oportunidad": "Oficial con subas diarias mínimas."
     },
     {
       "area": "Deuda",
@@ -208,23 +208,43 @@
     {
       "area": "Política",
       "estado": "Alerta",
-      "desafio": "Sin CNE ni fecha electoral.",
-      "oportunidad": "Indultos anunciados y TSJ en renovación."
+      "desafio": "Sin CNE, sin fecha electoral y sin lista de indultos.",
+      "oportunidad": "Criterios de indultos en preparación."
     }
   ],
   "que_hacer": [
-    "Si su empresa tiene acreencias con el Estado o PDVSA, ordene hoy la documentación: en una reestructuración, gana quien puede probar lo que le deben.",
-    "Planifique enero con un dólar más presionado si el barril no sube.",
-    "Asegure su energía para diciembre: más consumo es más demanda eléctrica y más cortes.",
-    "Si busca ser proveedor de los nuevos contratos petroleros, prepare certificaciones y capacidad de respuesta: esos clientes eligen por plazo y seguridad."
+    "Revise sus listas de precios de diciembre con la brecha a la vista: si sigue abriéndose, sus costos en divisas suben antes que sus ventas.",
+    "Planifique enero con un dólar más presionado si el barril se queda entre 82 y 90.",
+    "Asegure su energía para las fiestas: más consumo es más demanda eléctrica y más cortes.",
+    "Si tiene acreencias con el Estado o PDVSA, siga ordenando la documentación: el anuncio de reestructuración sigue en pie."
   ],
   "agenda": [
-    "Diciembre: indultos anunciados por el Gobierno y avance de la renovación del TSJ.",
+    "Antes de fin de año: lista y criterios de los indultos anunciados.",
     "Próximos días: interanual de la inflación de noviembre (BCV).",
     "Mediados de diciembre: informe mensual de la OPEP con la producción de noviembre.",
     "Martes 15 de diciembre, 20 h Buenos Aires / 19 h Caracas: segundo webinar \"Análisis del entorno venezolano y perspectivas para el año 2027\"."
   ],
   "fuentes": [
+    {
+      "texto": "Tasa BCV del 9 y 10 de diciembre: Finanzas Digital",
+      "url": "https://finanzasdigital.com/tasa-de-cambio-bcv-09-diciembre-2026/"
+    },
+    {
+      "texto": "Dólar oficial y Binance: El Caribe, 9 de diciembre",
+      "url": "https://www.elcaribe.com.do/panorama/dolar-venezuela-hoy-9-diciembre-2026/"
+    },
+    {
+      "texto": "Brent y WTI: Times Brasil/CNBC, 9 de diciembre",
+      "url": "https://timesbrasil.com.br/mundo/petroleo/petroleo-fecha-em-baixa-com-mercado-atento-a-oferta-no-oriente-medio-e-aos-estoques-dos-eua/"
+    },
+    {
+      "texto": "Indultos y Foro Penal: Noticias RCN, 4 de diciembre",
+      "url": "https://www.noticiasrcn.com/internacional/que-presos-politicos-recibiran-un-indulto-en-venezuela-antes-de-que-termine-2026-1088641"
+    },
+    {
+      "texto": "Indultos: El Diario, 4 de diciembre",
+      "url": "https://eldiario.com/2026/12/04/indulto-venezuela/"
+    },
     {
       "texto": "Reestructuración de deuda e indultos: La República/AFP, 2 de diciembre",
       "url": "https://www.larepublica.co/globoeconomia/delcy-rodriguez-anuncia-indultos-a-presos-politicos-y-plan-para-reestructurar-deuda-externa-de-venezuela-4538690"
@@ -236,18 +256,6 @@
     {
       "texto": "Inflación de noviembre y acumulada: Portafolio, 2 de diciembre",
       "url": "https://www.portafolio.co/internacional/inflacion-en-venezuela-baja-al-3-7-en-noviembre-y-alcanza-su-menor-nivel-en-mas-de-dos-anos-507587"
-    },
-    {
-      "texto": "Tasa BCV del 7 de diciembre: Finanzas Digital",
-      "url": "https://finanzasdigital.com/tasa-de-cambio-bcv-07-diciembre-2026/"
-    },
-    {
-      "texto": "Dólar oficial y paralelo: NTN24, 4 de diciembre",
-      "url": "https://www.ntn24.com/noticias-economia/dolar-oficial-en-venezuela-vuelve-a-subir-asi-cotiza-este-4-de-diciembre-671350"
-    },
-    {
-      "texto": "Brent y WTI: La República/Reuters, 4 de diciembre",
-      "url": "https://www.larepublica.co/globoeconomia/brent-cede-de-barrera-de-us-91-ante-mayores-inventarios-de-estados-unidos-4540619"
     },
     {
       "texto": "Reservas internacionales: Finanzas Digital, 30 de noviembre",
@@ -274,5 +282,5 @@
       "url": "https://finanzasdigital.com/base-monetaria-venezuela-2026-aumento-liquidez/"
     }
   ],
-  "nota": "Datos al 7 de diciembre. Reservas, riesgo país, M2, Merey y producción: último dato publicado, con su fecha. Interanual de noviembre todavía sin publicar."
+  "nota": "Datos al 10 de diciembre. Reservas, riesgo país, M2, Merey, producción y oro: último dato publicado, con su fecha. Interanual de noviembre todavía sin publicar."
 }
