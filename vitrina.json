@@ -1,20 +1,19 @@
 {
-  "edicion": "Martes 8 de diciembre de 2026",
-  "datos_al": "Datos al cierre del lunes 7",
+  "edicion": "Viernes 11 de diciembre de 2026",
+  "datos_al": "Datos al cierre del jueves 10",
   "lecturas": [
-    {"titulo": "La gran noticia", "texto": "Las grandes inversiones empiezan a derramar en las pymes: en la segunda ronda de negocios del RIGI, más de 2.600 proveedores argentinos se sentaron con 56 empresas compradoras. El Súper RIGI limita Ingresos Brutos a 0,5% en las provincias que adhieran."},
-    {"titulo": "El dato que ilusiona", "texto": "Vaca Muerta batió otro récord: 723.929 barriles diarios en octubre, 23,3% más que un año atrás. Las exportaciones de energía superan los US$ 14.000 millones en el año, con una suba de 57%."},
-    {"titulo": "Lo que preocupa", "texto": "La OCDE prevé que la inversión total caiga 9,2% en 2026 y el consumo privado 0,9%. En los comercios pyme, las ventas de alimentos cayeron 4,1% en noviembre (CAME)."},
-    {"titulo": "Brasil y China", "texto": "Milei asumió la presidencia del Mercosur pidiendo libertad para negociar acuerdos propios; Lula lo llamó una \"línea roja\". China ya desplazó a la Argentina como primer proveedor de vehículos de Brasil."},
-    {"titulo": "Nuestra lectura", "texto": "El país tiene un motor que funciona, la energía, y una herramienta para que arrastre a más empresas. El desafío es que el beneficio no quede solo en los grandes: la pyme que les vende sigue pagando impuesto al cheque y tasas municipales."}
+    {"titulo": "Lo bueno", "texto": "La industria creció 0,7% en octubre frente a septiembre, tercera suba mensual seguida según el INDEC. Todavía produce 2,7% menos que hace un año, pero la tendencia dejó de caer."},
+    {"titulo": "Precios", "texto": "La inflación de la Ciudad de Buenos Aires bajó a 1,6% en noviembre, desde 1,9% en octubre. Es una buena señal para el dato nacional que el INDEC publica el martes 15."},
+    {"titulo": "Lo que avanza", "texto": "El Presupuesto 2027 tiene dictamen en el Senado tras el acuerdo por las universidades ($ 9,3 billones) y se vota el jueves 17. El FMI trata a mediados de diciembre la tercera revisión, con un desembolso de US$ 900 millones."},
+    {"titulo": "La oportunidad", "texto": "Córdoba propone bajar Ingresos Brutos de 4,75% a 3,5% para 2027 y eximir al agro. Neuquén y Río Negro ya votaron sus rebajas. Falta que se sume la Provincia de Buenos Aires."},
+    {"titulo": "Nuestra lectura", "texto": "Los datos ya no empeoran y la política está ordenando las reglas para 2027. Lo que preocupa: la construcción cayó 4,3% en octubre y el consumo todavía no acompaña."}
   ],
   "tablero": [
-    {"indicador": "Riesgo país", "valor": "942 pb"},
-    {"indicador": "Dólar mayorista", "valor": "$ 1.621"},
-    {"indicador": "Oficial / blue", "valor": "$ 1.645 / $ 1.660"},
-    {"indicador": "MEP / CCL", "valor": "$ 1.662 / $ 1.769"},
-    {"indicador": "Reservas brutas (4/12)", "valor": "US$ 49.251 M"},
-    {"indicador": "Compras del BCRA (2026)", "valor": "US$ 16.610 M"}
+    {"indicador": "Riesgo país", "valor": "923 pb"},
+    {"indicador": "S&P Merval", "valor": "84.273 pts"},
+    {"indicador": "Dólar mayorista", "valor": "$ 1.628"},
+    {"indicador": "Oficial / blue", "valor": "$ 1.655 / $ 1.670"},
+    {"indicador": "MEP / CCL", "valor": "$ 1.657 / $ 1.753"}
   ],
-  "nota": "Cierre del lunes 7 de diciembre, con poca operatoria por el fin de semana largo. Fuentes: Elonce, Infobae, OCDE, CAME y Subsecretaría de Hidrocarburos."
+  "nota": "Cierre del jueves 10 de diciembre. Fuentes: Perfil, INDEC, Bloomberg Línea, Parlamentario e iProfesional."
 }
