@@ -1,19 +1,19 @@
 {
-  "edicion": "Viernes 11 de diciembre de 2026",
-  "datos_al": "Datos al cierre del jueves 10",
+  "edicion": "Martes 15 de diciembre de 2026",
+  "datos_al": "Datos al cierre del lunes 14",
   "lecturas": [
-    {"titulo": "Lo bueno", "texto": "La industria creció 0,7% en octubre frente a septiembre, tercera suba mensual seguida según el INDEC. Todavía produce 2,7% menos que hace un año, pero la tendencia dejó de caer."},
-    {"titulo": "Precios", "texto": "La inflación de la Ciudad de Buenos Aires bajó a 1,6% en noviembre, desde 1,9% en octubre. Es una buena señal para el dato nacional que el INDEC publica el martes 15."},
-    {"titulo": "Lo que avanza", "texto": "El Presupuesto 2027 tiene dictamen en el Senado tras el acuerdo por las universidades ($ 9,3 billones) y se vota el jueves 17. El FMI trata a mediados de diciembre la tercera revisión, con un desembolso de US$ 900 millones."},
-    {"titulo": "La oportunidad", "texto": "Córdoba propone bajar Ingresos Brutos de 4,75% a 3,5% para 2027 y eximir al agro. Neuquén y Río Negro ya votaron sus rebajas. Falta que se sume la Provincia de Buenos Aires."},
-    {"titulo": "Nuestra lectura", "texto": "Los datos ya no empeoran y la política está ordenando las reglas para 2027. Lo que preocupa: la construcción cayó 4,3% en octubre y el consumo todavía no acompaña."}
+    {"titulo": "La gran noticia", "texto": "El campo, la minería y la energía trajeron más de US$ 53.000 millones netos entre enero y octubre (BCR). Este año las reservas crecen por lo que el país vende, no por préstamos: el superávit de cuenta corriente es el más alto desde 2010."},
+    {"titulo": "El dato que sorprende", "texto": "El déficit comercial con Brasil bajó a US$ 2.115 millones entre enero y noviembre, menos de la mitad que en 2025. Las ventas de trigo a Brasil subieron 81,9% en noviembre y las de queso casi se duplicaron."},
+    {"titulo": "Lo que preocupa", "texto": "El riesgo país volvió a 973 puntos y en enero vencen unos US$ 4.400 millones. Esta semana el FMI trata la tercera revisión, que habilita US$ 900 millones. El empleo industrial cae hace 22 meses, sobre todo en textiles y metalmecánica."},
+    {"titulo": "Semana intensa", "texto": "Milei está en el G20 de Miami, hoy el INDEC publica la inflación de noviembre y el jueves 17 el Senado vota el Presupuesto 2027. La UIA propone un Pacto Fiscal para eliminar el impuesto al cheque y bajar Ingresos Brutos."},
+    {"titulo": "Nuestra lectura", "texto": "La Argentina ya genera dólares genuinos. Ahora necesita que la industria que compite con China tenga los mismos impuestos bajos que los sectores que exportan."}
   ],
   "tablero": [
-    {"indicador": "Riesgo país", "valor": "923 pb"},
-    {"indicador": "S&P Merval", "valor": "84.273 pts"},
-    {"indicador": "Dólar mayorista", "valor": "$ 1.628"},
-    {"indicador": "Oficial / blue", "valor": "$ 1.655 / $ 1.670"},
-    {"indicador": "MEP / CCL", "valor": "$ 1.657 / $ 1.753"}
+    {"indicador": "Riesgo país", "valor": "973 pb"},
+    {"indicador": "Oficial / blue", "valor": "$ 1.655 / $ 1.700"},
+    {"indicador": "MEP / CCL", "valor": "$ 1.672 / $ 1.764"},
+    {"indicador": "Reservas (2026)", "valor": "+US$ 7.470 M"},
+    {"indicador": "Exportaciones netas (ene-oct)", "valor": "US$ 30.271 M"}
   ],
-  "nota": "Cierre del jueves 10 de diciembre. Fuentes: Perfil, INDEC, Bloomberg Línea, Parlamentario e iProfesional."
+  "nota": "Cierre del lunes 14 de diciembre. Fuentes: El Esquiú, Bolsa de Comercio de Rosario, Abeceb, UIA e iProfesional."
 }
