@@ -1,9 +1,15 @@
 {
   "visible": true,
-  "etiqueta": "Webinar · dos ediciones completas",
-  "fecha": "1 y 15 de diciembre de 2026 · Google Meet",
+  "etiqueta": "Webinar completo · ya disponible gratis",
+  "fecha": "2 horas · grabado el 1 de diciembre de 2026",
   "titulo": "Análisis del entorno venezolano y perspectivas para el año 2027",
-  "texto": "Gracias a todos los que participaron en las dos ediciones. La grabación queda disponible en mi canal de YouTube: escenarios para 2027, la transición, la deuda, la electricidad y qué hacer como empresa o inversor. Suscríbase al canal para enterarse del próximo webinar.",
-  "boton": {"texto": "Mire la grabación en YouTube", "url": "https://www.youtube.com/@benjamintripier"},
-  "boton2": {"texto": "Apoyar estos análisis en Ko-fi", "url": "https://ko-fi.com/benjamintripier"}
+  "texto": "El webinar completo ya está abierto en YouTube: la transición congelada, cuatro escenarios con probabilidades, la deuda (FMI, auditoría y canje), la electricidad como techo del petróleo y qué hacer como empresa o inversor en 2027.",
+  "boton": {
+    "texto": "Ver el webinar completo",
+    "url": "https://youtu.be/fxUIg10RFgY"
+  },
+  "boton2": {
+    "texto": "Suscribirme al canal",
+    "url": "https://www.youtube.com/@benjamintripier?sub_confirmation=1"
+  }
 }
