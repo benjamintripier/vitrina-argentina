@@ -1,19 +1,49 @@
 {
-  "edicion": "Martes 15 de diciembre de 2026",
-  "datos_al": "Datos al cierre del lunes 14",
+  "edicion": "Viernes 18 de diciembre de 2026",
+  "datos_al": "Datos al cierre del jueves 17",
   "lecturas": [
-    {"titulo": "La gran noticia", "texto": "El campo, la minería y la energía trajeron más de US$ 53.000 millones netos entre enero y octubre (BCR). Este año las reservas crecen por lo que el país vende, no por préstamos: el superávit de cuenta corriente es el más alto desde 2010."},
-    {"titulo": "El dato que sorprende", "texto": "El déficit comercial con Brasil bajó a US$ 2.115 millones entre enero y noviembre, menos de la mitad que en 2025. Las ventas de trigo a Brasil subieron 81,9% en noviembre y las de queso casi se duplicaron."},
-    {"titulo": "Lo que preocupa", "texto": "El riesgo país volvió a 973 puntos y en enero vencen unos US$ 4.400 millones. Esta semana el FMI trata la tercera revisión, que habilita US$ 900 millones. El empleo industrial cae hace 22 meses, sobre todo en textiles y metalmecánica."},
-    {"titulo": "Semana intensa", "texto": "Milei está en el G20 de Miami, hoy el INDEC publica la inflación de noviembre y el jueves 17 el Senado vota el Presupuesto 2027. La UIA propone un Pacto Fiscal para eliminar el impuesto al cheque y bajar Ingresos Brutos."},
-    {"titulo": "Nuestra lectura", "texto": "La Argentina ya genera dólares genuinos. Ahora necesita que la industria que compite con China tenga los mismos impuestos bajos que los sectores que exportan."}
+    {
+      "titulo": "Una semana de buenas noticias",
+      "texto": "La inflación de noviembre fue 1,5%, la más baja del año, con alimentos casi quietos (+0,1%). Acumula 28,3% en el año y 31,9% en doce meses (INDEC)."
+    },
+    {
+      "titulo": "El Fondo aprobó",
+      "texto": "El directorio del FMI aprobó la tercera revisión y gira US$ 900 millones. Para 2027 proyecta crecimiento de 3% e inflación cercana a 20%."
+    },
+    {
+      "titulo": "Reglas votadas",
+      "texto": "El Senado aprobó el Presupuesto 2027 (44 a 27) y el Súper RIGI (42 a 28). Ambos vuelven a Diputados por los cambios; podría haber sesión el 29 de diciembre."
+    },
+    {
+      "titulo": "La oportunidad para pymes",
+      "texto": "El Súper RIGI obliga a los proyectos de más de US$ 1.000 millones a comprar al menos 20% de los bienes a proveedores nacionales. Santa Fe y Córdoba avanzan en bajar Ingresos Brutos; cheque y tasas municipales siguen sin fecha."
+    },
+    {
+      "titulo": "Nuestra lectura",
+      "texto": "Cerramos el año con precios más tranquilos, reglas votadas y el respaldo del Fondo. Es una buena base para que 2027 sea el año de la inversión, aunque en enero vencen más de US$ 4.000 millones."
+    }
   ],
   "tablero": [
-    {"indicador": "Riesgo país", "valor": "973 pb"},
-    {"indicador": "Oficial / blue", "valor": "$ 1.655 / $ 1.700"},
-    {"indicador": "MEP / CCL", "valor": "$ 1.672 / $ 1.764"},
-    {"indicador": "Reservas (2026)", "valor": "+US$ 7.470 M"},
-    {"indicador": "Exportaciones netas (ene-oct)", "valor": "US$ 30.271 M"}
+    {
+      "indicador": "Riesgo país",
+      "valor": "816 pb"
+    },
+    {
+      "indicador": "S&P Merval",
+      "valor": "91.019 pts"
+    },
+    {
+      "indicador": "Mayorista / oficial",
+      "valor": "$ 1.619 / $ 1.645"
+    },
+    {
+      "indicador": "MEP / CCL",
+      "valor": "$ 1.647 / $ 1.768"
+    },
+    {
+      "indicador": "Inflación noviembre",
+      "valor": "1,5%"
+    }
   ],
-  "nota": "Cierre del lunes 14 de diciembre. Fuentes: El Esquiú, Bolsa de Comercio de Rosario, Abeceb, UIA e iProfesional."
+  "nota": "Cierre del jueves 17 de diciembre. Fuentes: INDEC, FMI, Infobae, C5N, Forbes Argentina y Examedia."
 }
